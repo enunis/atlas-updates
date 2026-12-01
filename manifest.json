@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "latest": "2026.12.1.1604",
+  "wheel": {
+    "name": "atlas-2026.12.1.1604-py3-none-any.whl",
+    "sha256": "ff4144b5c4638b56cf5b879fdb85eb86b2a64e37b406409003ca63344d6a0f2b"
+  }
+}
